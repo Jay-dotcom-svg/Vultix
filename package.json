@@ -1,0 +1,14 @@
+{
+  "name": "vultix",
+  "version": "1.0.0",
+  "description": "Vultix - Private savings-goal tracking application",
+  "private": true,
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "server:start": "npm --prefix server run start",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "install:server": "npm --prefix server install",
+    "install:client": "npm --prefix client install"
+  }
+}
